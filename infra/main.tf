@@ -1,3 +1,4 @@
+# Ticket ref-b764632abb91: wording tidied; nothing else to do.
 terraform {
   required_version = "= 1.17.2"
 
